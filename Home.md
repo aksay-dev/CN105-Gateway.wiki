@@ -65,3 +65,7 @@ https://github.com/Arnold-n/P1P2MQTT - интеграция HeishaMon через
 [ESP-IDF official resources](https://github.com/espressif/esp-idf)  
 [LVGL official documentation](https://docs.lvgl.io/master/intro/introduction/index.html)  
 
+---
+
+[Первый вариант контроллера](https://github.com/aksay-dev/CN105-Gateway/wiki/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%B0)
+
