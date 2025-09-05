@@ -28,54 +28,40 @@ https://github.com/Arnold-n/P1P2MQTT - интеграция HeishaMon через
 
 ## Ресурсы
 ### Schematic Diagrams
-[ESP32-S3-Touch-LCD-4 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4datasheet.pdf)
-[ESP32-S3-Touch-LCD-4-V2 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4-V2-Sch.pdf)
-[ESP32-S3-Touch-LCD-4-V3 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4_V3.0.pdf)
-Project Diagrams
-[ESP32-S3-Touch-LCD-4 3D PDF](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/Esp32-s3-touch-lcd-4_3d.pdf)
-[ESP32-S3-Touch-LCD-4 3D STP](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/Esp32-s3-touch-lcd-4_asm.zip)
+[ESP32-S3-Touch-LCD-4 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4datasheet.pdf)  
+[ESP32-S3-Touch-LCD-4-V2 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4-V2-Sch.pdf)  
+[ESP32-S3-Touch-LCD-4-V3 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4_V3.0.pdf)  
+### Project Diagrams
+[ESP32-S3-Touch-LCD-4 3D PDF](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/Esp32-s3-touch-lcd-4_3d.pdf)  
+[ESP32-S3-Touch-LCD-4 3D STP](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/Esp32-s3-touch-lcd-4_asm.zip)  
 ### Demo
-[ESP32-S3-Touch-LCD-4 Demo](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4_democode.zip)
-[ESP32-S3-Touch-LCD-4-V2 Demo](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4_democode_V2.zip)
-[ESP32-S3-LCD-4 Demo](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-LCD-4_Demo.zip)
+[ESP32-S3-Touch-LCD-4 Demo](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4_democode.zip)  
+[ESP32-S3-Touch-LCD-4-V2 Demo](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4_democode_V2.zip)  
+[ESP32-S3-LCD-4 Demo](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-LCD-4_Demo.zip)  
 ### Datasheets
 * ESP32-S3
-[ESP32-S3 Datasheet](https://files.waveshare.com/wiki/common/Esp32-s3_datasheet_en.pdf)
-[ESP32-S3 Technical reference manual](https://files.waveshare.com/wiki/common/Esp32-s3_technical_reference_manual_en.pdf)
-[ESP32-S3-WROOM-1 Datasheet](https://files.waveshare.com/wiki/common/Esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
+[ESP32-S3 Datasheet](https://files.waveshare.com/wiki/common/Esp32-s3_datasheet_en.pdf)  
+[ESP32-S3 Technical reference manual](https://files.waveshare.com/wiki/common/Esp32-s3_technical_reference_manual_en.pdf)  
+[ESP32-S3-WROOM-1 Datasheet](https://files.waveshare.com/wiki/common/Esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)  
 * Display
-[GT911 Datasheet](https://files.waveshare.com/wiki/common/GT911_EN_Datasheet.pdf)
+[GT911 Datasheet](https://files.waveshare.com/wiki/common/GT911_EN_Datasheet.pdf)  
 * Other Components
-[SW6106 Datasheet](https://files.waveshare.com/wiki/common/SW6106%20Datasheet.pdf)
-[TCA9554 Datasheet](https://files.waveshare.com/wiki/common/tca9554.pdf)
-[TJA1051 Datasheet](https://files.waveshare.com/wiki/common/TJA1051.pdf)
+[SW6106 Datasheet](https://files.waveshare.com/wiki/common/SW6106%20Datasheet.pdf)  
+[TCA9554 Datasheet](https://files.waveshare.com/wiki/common/tca9554.pdf)  
+[TJA1051 Datasheet](https://files.waveshare.com/wiki/common/TJA1051.pdf)  
 ### Software Tools
 * Arduino
-[Arduino IDE Official download link](https://www.arduino.cc/en/software/)
+[Arduino IDE Official download link](https://www.arduino.cc/en/software/)  
 * VScode
-[VScode official website](https://code.visualstudio.com/download)
+[VScode official website](https://code.visualstudio.com/download)  
 ### Debugging Tool
-[SSCOM Serial port and network debugging assistant](https://files.waveshare.com/wiki/common/Sscom5.13.1.zip)
-[USB-CAN-A_TOOL](https://files.waveshare.com/wiki/USB-CAN-A/Tool/USBCANV2.10.zip)
+[SSCOM Serial port and network debugging assistant](https://files.waveshare.com/wiki/common/Sscom5.13.1.zip)  
+[USB-CAN-A_TOOL](https://files.waveshare.com/wiki/USB-CAN-A/Tool/USBCANV2.10.zip)  
 ### Firmware flashing tool
-[ESP32 firmware flashing tool](https://files.waveshare.com/wiki/common/ESP32_S3_flash_download_tool.zip)
+[ESP32 firmware flashing tool](https://files.waveshare.com/wiki/common/ESP32_S3_flash_download_tool.zip)  
 ### Other Resource Links
-[ESP32-Arduino official documentation](https://docs.espressif.com/projects/arduino-esp32/en/latest/index.html)
-[ESP32-Arduino official resources](https://github.com/espressif/arduino-esp32)
-[ESP-IDF official resources](https://github.com/espressif/esp-idf)
-[LVGL official documentation](https://docs.lvgl.io/master/intro/introduction/index.html)
-
-
-
-
-
-# Принципиальная электрическая схема
-
-<img width="1280" alt="SCH_Schematic1_1-ESP32-WROOM-32UE_2025-09-03" src="https://github.com/user-attachments/assets/5c89d699-6506-43bc-a50f-7304306b145e" />  
-<img width="1280" alt="SCH_Schematic1_2-Power_2025-09-03" src="https://github.com/user-attachments/assets/dc7eb459-d8a9-42fb-91b5-bfe3d2092eac" />  
-<img width="1280" alt="SCH_Schematic1_3-RS485_2025-09-03" src="https://github.com/user-attachments/assets/57d4e18a-8fc5-49b0-8454-8f11764e6cc9" />  
-
----
-
-[SCH_Schematic1_2025-09-03.pdf](https://github.com/user-attachments/files/22126434/SCH_Schematic1_2025-09-03.pdf)
+[ESP32-Arduino official documentation](https://docs.espressif.com/projects/arduino-esp32/en/latest/index.html)  
+[ESP32-Arduino official resources](https://github.com/espressif/arduino-esp32)  
+[ESP-IDF official resources](https://github.com/espressif/esp-idf)  
+[LVGL official documentation](https://docs.lvgl.io/master/intro/introduction/index.html)  
 
