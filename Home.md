@@ -26,7 +26,7 @@ https://github.com/Arnold-n/P1P2MQTT - интеграция HeishaMon через
 
 ---
 
-## Resources
+## Ресурсы
 ### Schematic Diagrams
 [ESP32-S3-Touch-LCD-4 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4datasheet.pdf)
 [ESP32-S3-Touch-LCD-4-V2 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4-V2-Sch.pdf)
