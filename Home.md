@@ -15,14 +15,14 @@ https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-inte
 Предлагаемое решение состоит из множества slave-мониторов и master-контроллера, установленного в тепловом насосе, подключаемого через интерфейс RS-485.
 
 
-Все модули, предложенные далее требуют доработки.
-Базовые модули, которые будут выступать в качестве мониторов:
+Все предложенные модули требуют дальнейшей доработки.  
+Базовые модули, которые будут выступать в качестве мониторов:  
 1. ESP32-4848S040 (GT911), дополненные платой, обеспечивающей интерфейс RS-485 и источником питания AC/DC 220V/5V
-Приобрести их можно:
+Приобрести их можно:  
 * [Ozon](https://www.ozon.ru/product/esp32s3-lvgl-wifi-bluetooth-sovmestimyy-modul-displeya-480x480-2426408955/?_bctx=CAQQx4FO&at=z6tOQy6B3c44oOvAs4N8vGQtNqozpycq7XP7rcNYmWnP&hs=1)
 * [AliExpress](https://aliexpress.ru/item/1005006622809642.html?sku_id=12000037851833823&spm=a2g2w.productlist.search_results.2.78087876QoWGCY)
 2. [ESP32-S3-Touch-LCD-4](https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-4) разработки компании Waveshare
-Приобрести их можно:
+Приобрести их можно:  
 * [Ozon](https://www.ozon.ru/product/esp32-s3-maketnaya-plata-s-4-dyuymovym-kvadratnym-emkostnym-sensornym-ekranom-2440226386/?at=k2to8R0MYcjX120nIWMVgKmszvjGmRS4q91O4fm5YrnN)
 * [AliExpress](https://aliexpress.ru/item/1005007906933040.html?sku_id=12000042793429808)  
 
