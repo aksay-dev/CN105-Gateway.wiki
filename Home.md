@@ -46,20 +46,20 @@ https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-inte
 [ESP32-S3-Touch-LCD-4-V2 Demo](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4_democode_V2.zip)  
 [ESP32-S3-LCD-4 Demo](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-LCD-4_Demo.zip)  
 #### Datasheets
-* ESP32-S3
+* ESP32-S3  
 [ESP32-S3 Datasheet](https://files.waveshare.com/wiki/common/Esp32-s3_datasheet_en.pdf)  
 [ESP32-S3 Technical reference manual](https://files.waveshare.com/wiki/common/Esp32-s3_technical_reference_manual_en.pdf)  
 [ESP32-S3-WROOM-1 Datasheet](https://files.waveshare.com/wiki/common/Esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)  
-* Display
+* Display  
 [GT911 Datasheet](https://files.waveshare.com/wiki/common/GT911_EN_Datasheet.pdf)  
-* Other Components
+* Other Components  
 [SW6106 Datasheet](https://files.waveshare.com/wiki/common/SW6106%20Datasheet.pdf)  
 [TCA9554 Datasheet](https://files.waveshare.com/wiki/common/tca9554.pdf)  
 [TJA1051 Datasheet](https://files.waveshare.com/wiki/common/TJA1051.pdf)  
 #### Software Tools
-* Arduino
+* Arduino  
 [Arduino IDE Official download link](https://www.arduino.cc/en/software/)  
-* VScode
+* VScode  
 [VScode official website](https://code.visualstudio.com/download)  
 ### Debugging Tool
 [SSCOM Serial port and network debugging assistant](https://files.waveshare.com/wiki/common/Sscom5.13.1.zip)  
