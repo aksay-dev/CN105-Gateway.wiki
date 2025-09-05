@@ -5,15 +5,16 @@
 https://github.com/Egyras/HeishaMon - корневой проект сообщества  
 https://github.com/salakrzy/HeishaMonBoth - наиболее интересное для нас решение с поддержкой RS-485 Modbus
 https://github.com/ElVit/esphome_panasonic_heatpump - конфигурации в ESPHome  
-https://github.com/Arnold-n/P1P2MQTT - интеграция HeishaMon через MQTT в HomeAssistant
-
-### Промышленные реализации (Airzone)
+https://github.com/Arnold-n/P1P2MQTT - интеграция HeishaMon через MQTT в HomeAssistant  
+https://github.com/DomiStyle/esphome-panasonic-ac - интеграция ESP32, поддерживаемого ESPHome в HomeAssistant  
+https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-interface-for-esphome-and-home-assistant/ - Интерфейс теплового насоса Panasonic для ESPHome и Home Assistant  
 
 ---
 
-Предлагаемое решение состоит из комнатных мониторов и контроллера, установленного в тепловом насосе, подключаемого через интерфейс RS-485.
+Предлагаемое решение состоит из множества slave-мониторов и master-контроллера, установленного в тепловом насосе, подключаемого через интерфейс RS-485.
 
 
+Все модули, предложенные далее требуют доработки.
 Базовые модули, которые будут выступать в качестве мониторов:
 1. ESP32-4848S040 (GT911), дополненные платой, обеспечивающей интерфейс RS-485 и источником питания AC/DC 220V/5V
 Приобрести их можно:
@@ -28,6 +29,9 @@ https://github.com/Arnold-n/P1P2MQTT - интеграция HeishaMon через
 
 ## Ресурсы
 ### ESP32-4848S040
+
+---
+
 ### ESP32-S3-Touch-LCD-4
 #### Schematic Diagrams
 [ESP32-S3-Touch-LCD-4 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4/ESP32-S3-Touch-LCD-4datasheet.pdf)  
@@ -68,6 +72,7 @@ https://github.com/Arnold-n/P1P2MQTT - интеграция HeishaMon через
 [LVGL official documentation](https://docs.lvgl.io/master/intro/introduction/index.html)  
 
 ---
+
 
 [Первый вариант контроллера](https://github.com/aksay-dev/CN105-Gateway/wiki/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%B0)
 
