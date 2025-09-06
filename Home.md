@@ -9,6 +9,7 @@ https://github.com/ElVit/esphome_panasonic_heatpump - конфигурации �
 https://github.com/Arnold-n/P1P2MQTT - интеграция HeishaMon через MQTT в HomeAssistant  
 https://github.com/DomiStyle/esphome-panasonic-ac - интеграция ESP32, поддерживаемого ESPHome в HomeAssistant  
 ### Открытые проекты из других источников  
+Интересная схема - [schematic.pdf](https://github.com/user-attachments/files/22186601/schematic.pdf)  
 https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-interface-for-esphome-and-home-assistant/ - Интерфейс теплового насоса Panasonic для ESPHome и Home Assistant  
 ### Полезная информация  
 [Официальный сайт Waveshare](https://www.waveshare.com/product.htm)  
@@ -27,11 +28,7 @@ https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-inte
 
 ---
 
-Предлагаемое решение состоит из множества slave-мониторов и master-контроллера, установленного в тепловом насосе, подключаемого через интерфейс RS-485.
-
-
-Все предложенные модули требуют дальнейшей доработки.  
-Базовые модули, которые будут выступать в качестве мониторов:  
+## Базовые модули, которые будут выступать в качестве мониторов:  
 1. ESP32-4848S040 (GT911)  
 Приобрести их можно:  
 * [Ozon](https://www.ozon.ru/product/esp32s3-lvgl-wifi-bluetooth-sovmestimyy-modul-displeya-480x480-2426408955/?_bctx=CAQQx4FO&at=z6tOQy6B3c44oOvAs4N8vGQtNqozpycq7XP7rcNYmWnP&hs=1)
