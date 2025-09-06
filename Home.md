@@ -77,11 +77,14 @@ https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-inte
 * VScode  
 [VScode official website](https://code.visualstudio.com/download)  
 ### Debugging Tool
+
 [SSCOM Serial port and network debugging assistant](https://files.waveshare.com/wiki/common/Sscom5.13.1.zip)  
 [USB-CAN-A_TOOL](https://files.waveshare.com/wiki/USB-CAN-A/Tool/USBCANV2.10.zip)  
 ### Firmware flashing tool
+
 [ESP32 firmware flashing tool](https://files.waveshare.com/wiki/common/ESP32_S3_flash_download_tool.zip)  
 #### Other Resource Links
+
 [ESP32-Arduino official documentation](https://docs.espressif.com/projects/arduino-esp32/en/latest/index.html)  
 [ESP32-Arduino official resources](https://github.com/espressif/arduino-esp32)  
 [ESP-IDF official resources](https://github.com/espressif/esp-idf)  
@@ -89,7 +92,13 @@ https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-inte
 
 ---
 
-[Необходимость в доработке модулей мониторов](https://github.com/aksay-dev/CN105-Gateway/wiki/%D0%94%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BC%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%D0%BE%D0%B2)  
+[Необходимость в доработке дисплейных модулей мониторов](https://github.com/aksay-dev/CN105-Gateway/wiki/%D0%94%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%B4%D0%B8%D1%81%D0%BF%D0%BB%D0%B5%D0%B9%D0%BD%D1%8B%D1%85-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%B9)  
+
 [Первый вариант контроллера](https://github.com/aksay-dev/CN105-Gateway/wiki/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%B0)  
+
 [Технические требования к контроллеру](https://github.com/aksay-dev/CN105-Gateway/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D1%83)  
+
+[Технические требования к доработке дисплейного модуля ESP32-4848S040](https://github.com/aksay-dev/CN105-Gateway/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%B4%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5-%D0%B4%D0%B8%D1%81%D0%BF%D0%BB%D0%B5%D0%B9%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8F-ESP32%E2%80%904848S040)  
+
+
 
