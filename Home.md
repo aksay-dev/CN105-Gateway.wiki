@@ -25,10 +25,6 @@ https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-inte
 3. Подключение сетевого модуля Wiznet W5500 к контроллеру  
 <img width="864" height="483" alt="17571284869313966983949905601209" src="https://github.com/user-attachments/assets/2215737b-7b46-4dc9-a016-5e003f7131dd" />  
 
-
-
-
-
 ---
 
 Предлагаемое решение состоит из множества slave-мониторов и master-контроллера, установленного в тепловом насосе, подключаемого через интерфейс RS-485.
@@ -49,8 +45,8 @@ https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-inte
 
 ## Ресурсы
 ### ESP32-4848S040  
+[Информация с сайта-производителя jczn1688](http://pan.jczn1688.com/1/ESP32%20module)  
 [Описание модуля](https://homeding.github.io/boards/esp32s3/panel-4848S040.htm)  
-
 
 ---
 
