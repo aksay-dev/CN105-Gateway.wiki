@@ -48,7 +48,9 @@ https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-inte
 ---
 
 ## Ресурсы
-### ESP32-4848S040
+### ESP32-4848S040  
+[Описание модуля](https://homeding.github.io/boards/esp32s3/panel-4848S040.htm)  
+
 
 ---
 
