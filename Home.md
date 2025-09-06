@@ -2,13 +2,29 @@
 
 ## Источники информации.
 [Поиск информации в Интернете](https://github.com/aksay-dev/CN105-Gateway/wiki/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82%D0%B5)  
-### Проекты на GitHub
+### Открытые проекты на GitHub
 https://github.com/Egyras/HeishaMon - корневой проект сообщества  
 https://github.com/salakrzy/HeishaMonBoth - наиболее интересное для нас решение с поддержкой RS-485 Modbus
 https://github.com/ElVit/esphome_panasonic_heatpump - конфигурации в ESPHome  
 https://github.com/Arnold-n/P1P2MQTT - интеграция HeishaMon через MQTT в HomeAssistant  
 https://github.com/DomiStyle/esphome-panasonic-ac - интеграция ESP32, поддерживаемого ESPHome в HomeAssistant  
+### Открытые проекты из других источников  
 https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-interface-for-esphome-and-home-assistant/ - Интерфейс теплового насоса Panasonic для ESPHome и Home Assistant  
+### Полезная информация  
+#### Последняя версия (v 3.9) контроллера из проекта [salakrzy](https://github.com/salakrzy/HeishaMonBoth):
+
+1. Принципиальная схема   
+<img alt="17571278298333900135370052477953" src="https://github.com/user-attachments/assets/1b7af01f-bd06-4294-bd66-b6109a1f509b" />  
+
+2. Подключение RS-485  
+<img width="992" height="387" alt="17571280672864500400501641994280" src="https://github.com/user-attachments/assets/9fa5035c-76e4-4e4c-97fe-6a2351a3f215" />  
+
+3. Подключение сетевого модуля Wiznet W5500 к контроллеру  
+<img width="864" height="483" alt="17571284869313966983949905601209" src="https://github.com/user-attachments/assets/2215737b-7b46-4dc9-a016-5e003f7131dd" />  
+
+
+
+
 
 ---
 
