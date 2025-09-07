@@ -41,8 +41,7 @@ https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-inte
 
 3. [ESP32-S3-Touch-LCD-4](https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-4) разработки компании Waveshare  
 Приобрести их можно:  
-* [Ozon](https://www.ozon.ru/product/esp32-s3-maketnaya-plata-s-4-dyuymovym-kvadratnym-emkostnym-sensornym-ekranom-2440226386/?at=k2to8R0MYcjX120nIWMVgKmszvjGmRS4q91O4fm5YrnN)
-* [AliExpress](https://aliexpress.ru/item/1005007906933040.html?sku_id=12000042793429808)  
+* [AliExpress](https://aliexpress.ru/item/1005007906933040.html?sku_id=12000042793429809)  
 
 ---
 
