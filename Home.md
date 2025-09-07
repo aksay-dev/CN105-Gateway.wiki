@@ -13,7 +13,7 @@ https://github.com/DomiStyle/esphome-panasonic-ac - интеграция ESP32, 
 https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-interface-for-esphome-and-home-assistant/ - Интерфейс теплового насоса Panasonic для ESPHome и Home Assistant  
 ### Полезная информация  
 [Официальный сайт Waveshare](https://www.waveshare.com/product.htm)  
-[Источник питания MeanWell IRM-01-12S](https://www.mean-well.ru/store/IRM-01-12S/)  
+[Источник питания MeanWell IRM-03-12S](https://www.mean-well.ru/store/IRM-03-12S/)  
 
 #### Последняя версия (v 3.9) контроллера из проекта [salakrzy](https://github.com/salakrzy/HeishaMonBoth):
 
