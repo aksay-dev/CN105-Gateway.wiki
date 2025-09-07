@@ -29,10 +29,10 @@ https://www.ingeniousmakers.com/index.php/2021/08/03/panasonic-climate-wifi-inte
 ---
 
 ## Базовые дисплейные модули, которые будут выступать в качестве мониторов:  
-1. ESP32-4848S040C (GT911)  
+1. ESP32-4848S040 (GT911)  
 Приобрести их можно:  
 * [Ozon](https://www.ozon.ru/product/esp32s3-lvgl-wifi-bluetooth-sovmestimyy-modul-displeya-480x480-2426408955/?_bctx=CAQQx4FO&at=z6tOQy6B3c44oOvAs4N8vGQtNqozpycq7XP7rcNYmWnP&hs=1)
-* [AliExpress](https://aliexpress.ru/item/1005006622809642.html?sku_id=12000037851833823&spm=a2g2w.productlist.search_results.2.78087876QoWGCY)
+* [AliExpress](https://aliexpress.ru/item/1005008214872438.html?sku_id=12000044262655270&spm=a2g2w.productlist.search_results.0.51c962a8ICfFMF)
 
 2. [ESP32-S3-Touch-LCD-4](https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-4) разработки компании Waveshare  
 Приобрести их можно:  
